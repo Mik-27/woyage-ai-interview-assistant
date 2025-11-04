@@ -1,0 +1,5 @@
+{
+  "name": "Woyage AI Interview Assistant",
+  "description": "An AI-powered tool to generate high-quality, relevant follow-up questions for interviews based on a candidate's answer.",
+  "requestFramePermissions": []
+}
